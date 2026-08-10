@@ -1,0 +1,27 @@
+# Node
+node_modules/
+npm-debug.log
+.env
+.DS_Store
+
+# Database
+database/*.db
+database/*.db-journal
+database/*.db-wal
+database/*.db-shm
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ESP32
+esp32/*/.idea/
+esp32/*/.vscode/
+esp32/*/build/
+esp32/*/sdkconfig
+
+# Logs
+logs/
+*.log
